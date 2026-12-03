@@ -6,6 +6,8 @@
 >
 > 🧩 **一套行业无关的 Agent 骨架** — 换掉 System Prompt 和工具函数，就能变成任何领域的智能助手。
 
+> 🔗 **姊妹项目 / Sibling project**：多 Agent 协作版本见 [hotel-ai-multi-agent](https://github.com/JosephHu04/hotel-ai-multi-agent) —— 6 个 Agent 并行协作处理整间房的请求；本仓是其 `agents/service-agent/` 单 Agent 版本的完整演进史（v1 → v3）。
+
 [![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-1.2-green)](https://langchain-ai.github.io/langgraph/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688)](https://fastapi.tiangolo.com/)
@@ -25,7 +27,7 @@
 | **v2.2.0** | [🔖](https://github.com/JosephHu04/hotel-room-service-agent/releases/tag/v2.2.0) | 新增 LLM 逻辑合理性检查：安全检测后、RAG 前多一层把关 |
 | **v3.0.0** | [🔖](https://github.com/JosephHu04/hotel-room-service-agent/releases/tag/v3.0.0) | 本地 Ollama + TF-IDF RAG + JSON 持久化，架构 4→2 节点 |
 
-> 💡 点击 🔖 跳转到对应版本的详细 Release Notes。完整 commit 历史见 [GitHub Commits](https://github.com/JosephHu04/hotel-room-service-agent/commits/master)。
+> 💡 点击 🔖 跳转到对应版本的详细 Release Notes。完整 commit 历史见 [GitHub Commits](https://github.com/JosephHu04/hotel-room-service-agent/commits/main)。
 
 ---
 
@@ -423,6 +425,9 @@ MIT License
 
 ---
 
+<details>
+<summary>🇬🇧 <b>English version</b> — click to expand</summary>
+
 > ————
 
 # 🏨 Hotel Room Service Agent v3
@@ -808,3 +813,5 @@ MIT License
 ---
 
 *Built with LangGraph · Ollama · FastAPI · Gradio*
+
+</details>
