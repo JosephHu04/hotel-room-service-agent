@@ -206,8 +206,8 @@ v3: START → RAG → Agent(LLM + 8 Tools) ⇄ Tools → END
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/JosephHu04/hotel-room-service-agent-v2.git
-cd hotel-room-service-agent-v2
+git clone https://github.com/JosephHu04/hotel-room-service-agent.git
+cd hotel-room-service-agent
 
 # 2. 下载模型（首次，约 5GB）
 ollama pull qwen3:8b
@@ -612,8 +612,8 @@ v3: START → RAG → Agent(LLM + 8 Tools) ⇄ Tools → END
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/JosephHu04/hotel-room-service-agent-v2.git
-cd hotel-room-service-agent-v2
+git clone https://github.com/JosephHu04/hotel-room-service-agent.git
+cd hotel-room-service-agent
 
 # 2. Pull the model (first time, ~5GB)
 ollama pull qwen3:8b
