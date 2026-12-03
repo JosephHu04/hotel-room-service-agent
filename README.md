@@ -13,6 +13,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688)](https://fastapi.tiangolo.com/)
 [![Ollama](https://img.shields.io/badge/LLM-Ollama%20qwen3:8b-FF6B00)](https://ollama.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![CI](https://github.com/JosephHu04/hotel-room-service-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/JosephHu04/hotel-room-service-agent/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-v3.0.0-brightgreen)](https://github.com/JosephHu04/hotel-room-service-agent/releases)
 
 ---
